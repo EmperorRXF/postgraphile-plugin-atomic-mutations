@@ -67,7 +67,7 @@
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
     "@dataplan/pg": "^1",
-    "@types/node": "^22",
+    "@types/node": "^26",
     "@types/pg": "^8.23.1",
     "@vitest/coverage-v8": "^5",
     "grafast": "^1",
