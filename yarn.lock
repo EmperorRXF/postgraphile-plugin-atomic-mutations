@@ -2238,7 +2238,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphile-build-pg@npm:4.14.1, graphile-build-pg@npm:^4.14.1":
+"graphile-build-pg@npm:4.14.1":
   version: 4.14.1
   resolution: "graphile-build-pg@npm:4.14.1"
   dependencies:
@@ -2256,7 +2256,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphile-build-pg@npm:^5.2.0":
+"graphile-build-pg@npm:^5.2.0, graphile-build-pg@npm:^5.2.1":
   version: 5.2.1
   resolution: "graphile-build-pg@npm:5.2.1"
   dependencies:
@@ -3375,7 +3375,7 @@ __metadata:
   resolution: "postgraphile-plugin-atomic-mutations-test-v4@workspace:test/v4"
   dependencies:
     graphile-build: "npm:^4.14.1"
-    graphile-build-pg: "npm:^4.14.1"
+    graphile-build-pg: "npm:^5.2.1"
     graphile-utils: "npm:^4.14.1"
     graphql: "npm:^15.10.1"
     pg: "npm:^8.16.0"
